@@ -1,14 +1,22 @@
 {
-    "name": "ytg - youtube thumbnail grabber",
-    "description": "Grab Youtube thumbnails",
-    "version": "1.0",
-    "manifest_version": 3,
-    "action": {
-        "default_popup": "popup.html"
-    },
-    "icons": {
-        "16": "icons/icon16.png",
-        "48": "icons/icon48.png",
-        "128": "icons/icon128.png"
-    }
+  "name": "YTG - Youtube Thumbnail Grabber",
+  "author": "https://fvrtrp.com",
+  "description": "Grab Youtube thumbnails...from anywhere",
+  "version": "1.1",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "contextMenus",
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
   }
+}
