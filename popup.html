@@ -2,22 +2,42 @@
 <html>
 
 <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="popup.css">
+  <meta charset="UTF-8">
 </head>
 
 <body>
-  <a href="https://fvrtrp.com/">
-    <div class="appName">YTG</div>
-    <div class="appDescription">YOUTUBE THUMBNAIL GRABBER</div>
-  </a>
-  <input id="userInput" placeholder="Paste youtube url here" autofocus />
-  <div id="result">
-    <div class="instructions">
-      Click on an image to open it on a new tab.
-    </div>
+  <div class="container">
+    <header>
+      <a href="https://fvrtrp.com/" target="_blank" class="brand">
+        <img src="icons/icon48.png" alt="YTG" class="logo-img">
+        <div class="tagline">Thumbnail Grabber</div>
+      </a>
+    </header>
+
+    <main>
+      <div class="input-wrapper">
+        <input id="userInput" placeholder="Paste YouTube URL here..." autofocus autocomplete="off" />
+        <div class="input-glow"></div>
+      </div>
+
+      <div id="error" class="error-message"></div>
+
+      <div id="result">
+        <div class="instructions">
+          Tap an image to open
+        </div>
+        <!-- Results will be injected here by popup.js -->
+      </div>
+    </main>
+
+    <footer>
+      <a class="attribution" href="https://fvrtrp.com/" target="_blank" title="Visit fvrtrp">fvrtrp</a>
+    </footer>
   </div>
-  <a class="attribution" href="https://fvrtrp.com/" target="_black" title="attribution">fvrtrp</a>
-  <div id="error"></div>
   <script src="popup.js"></script>
 </body>
 
